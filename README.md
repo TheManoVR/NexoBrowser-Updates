@@ -10,10 +10,10 @@ Développé pour les utilisateurs qui recherchent un navigateur simple, performa
 - 🔎 **9 moteurs de recherche** – Choisissez parmi 9 moteurs de recherche différents selon vos préférences.
 - 🆓 **100 % gratuit** – Aucune souscription ni aucun paiement nécessaire.
 - 🔐 **Sans compte obligatoire** – Utilisez le navigateur sans avoir besoin de créer un compte.
-- 💻 **Compatible Windows** – Conçu pour fonctionner sur les ordinateurs Windows.
+- 💻 **Compatible Windows & Android** – Conçu pour fonctionner sur les ordinateurs Windows et sur android en **BETA**.
 - ⚡ **Rapide et léger** – Une expérience de navigation pensée pour les performances.
 
-## 💻 Configuration minimale
+## 💻 Configuration minimale (PC)
 
 | Composant | Minimum requis |
 |---|---|
@@ -26,12 +26,13 @@ Développé pour les utilisateurs qui recherchent un navigateur simple, performa
 ## 🔎 9 moteurs de recherche
 
 Nexo Browser intègre 9 moteurs de recherche différents afin de laisser chaque utilisateur choisir celui qui lui convient.
+Sur android, il intègre seulement NexoFind.
 
 ## 🎯 Notre objectif
 
 L'objectif de Nexo Browser est simple : proposer un navigateur gratuit, accessible et surtout peu gourmand en ressources.
 
-Nous souhaitons rendre la navigation web agréable, même sur les ordinateurs disposant de ressources limitées.
+Nous souhaitons rendre la navigation web agréable, même sur les ordinateurs & téléphones disposant de ressources limitées.
 
 ## 📥 Téléchargement
 
