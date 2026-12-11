@@ -26,7 +26,6 @@ Développé pour les utilisateurs qui recherchent un navigateur simple, performa
 ## 🔎 9 moteurs de recherche
 
 Nexo Browser intègre 9 moteurs de recherche différents afin de laisser chaque utilisateur choisir celui qui lui convient.
-Sur android, il intègre seulement NexoFind.
 
 ## 🎯 Notre objectif
 
